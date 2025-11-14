@@ -1,0 +1,193 @@
+/* @font-face {
+  font-display: swap;
+  font-family: "Play";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/play-v21-latin-700.woff2") format("woff2"),
+    url("../fonts/play-v21-latin-700.ttf") format("truetype");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/roboto-v49-latin-regular.woff2") format("woff2"),
+    url("../fonts/roboto-v49-latin-regular.ttf") format("truetype");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/roboto-v49-latin-600.woff2") format("woff2"),
+    url("../fonts/roboto-v49-latin-600.ttf") format("truetype");
+} */
+
+:root {
+  --color-primery-light: #2b7fff;
+  --color-primery-dark: #011c44;
+  --color-brend-light: #ffffff;
+  --color-item-black: #747272;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding-left: 24px;
+  padding-right: 24px;
+
+  color: var(--color-primery-dark);
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  /* 18 18 22  */
+  font-weight: 400;
+  /* 700 400 400 b(600) s(600) */
+  line-height: 1;
+  /* 21 21  */
+  background-color: var(--color-brend-light);
+}
+/* ul,
+li {
+  display: inline-block;
+} */
+button {
+  background-color: var(--color-primery-light);
+  color: var(--color-brend-light);
+  border: 2px solid var(--color-primery-light);
+  border-radius: 32px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+  cursor: pointer;
+  font-family: "Roboto", sans-serif;
+}
+button:hover {
+  color: var(--color-primery-dark);
+  background-color: transparent;
+}
+span {
+  font-weight: 700;
+  color: var(--color-primery-light);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+}
+h1,
+h2 {
+  font-family: "Play", sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  margin-bottom: 48px;
+}
+ul {
+  list-style-type: none;
+}
+a {
+  color: var(--color-primery-dark);
+
+  font-style: normal;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--color-primery-light);
+  font-weight: 700;
+}
+.contions {
+  width: 100%;
+  max-width: 1264px;
+  margin: 0 auto;
+}
+.section {
+  margin-bottom: 96px;
+}
+
+/* головна частна */
+.hero-item {
+  margin-bottom: 16px;
+}
+.hero-title {
+  font-size: 140px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+.hero-button {
+  width: 219px;
+  height: 53px;
+  margin-bottom: 14px;
+}
+.hero-offer {
+  font-size: 12px;
+}
+
+.accent-span {
+  text-transform: capitalize;
+}
+/* перевтілення  */
+.eincarnation-section {
+  margin-bottom: 176px;
+}
+.eincarnation-section p {
+  font-size: 22px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+.eincarnation-title {
+  margin-bottom: 40px;
+}
+.accent-black {
+  color: var(--color-primery-dark);
+  font-weight: 600;
+}
+/* Чому люди обирають нас */
+.advantages-section p {
+  line-height: 1.3;
+}
+
+/* Наші процедури */
+.procedures-title {
+  font-size: 22px;
+  line-height: 1.18;
+  font-weight: 400;
+}
+
+/* як нас знайти */
+.contact-button {
+  width: 281px;
+  height: 53px;
+}
+.products-title {
+  font-weight: 600;
+  font-size: 22px;
+}
+.products-section input {
+  width: 310px;
+  height: 52px;
+  border-radius: 32px;
+  border: 2px solid var(--color-item-black);
+  padding: 18px 32px;
+  font-family: "Roboto", sans-serif;
+}
+.products-item,
+.products-item a {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--color-item-black);
+}
+.products-item a {
+  text-decoration: underline;
+}
+.products-mapa {
+  width: 605px;
+  height: 481px;
+}
+/* footer */
+.address-copyright {
+  color: var(--color-item-black);
+}
